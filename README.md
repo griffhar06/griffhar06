@@ -1,16 +1,16 @@
-## Hi there 👋
+# Griffin Harris
 
-<!--
-**griffhar06/griffhar06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Science and Statistics undergraduate at the University of Wisconsin–Madison.
 
-Here are some ideas to get you started:
+## Interests
+- Statistical modeling and inference
+- Machine learning
+- Applied data science in healthcare and public health
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical skills
+- Python: pandas, NumPy, scikit-learn
+- R: tidyverse, ggplot2
+- SQL
+- Statistical modeling and model evaluation
+
+Currently seeking Summer 2027 internships in data science, analytics, and related fields.
